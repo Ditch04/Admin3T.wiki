@@ -2,7 +2,8 @@
 - installation de ESXi 
 - Configuration dans VMWare
 - Configuration de ESXi
-- Création des VM centos
+- Création des VM CentOS
+- Configuration de la VM CentOs
 
 # Installation de l'hyperviseur ESXi 
 Vous trouverez tous les ISO nécessaire dans le repo github de ce wiki.
@@ -11,10 +12,10 @@ Vous trouverez tous les ISO nécessaire dans le repo github de ce wiki.
 
 2) Une fois l'installation de ESXi terminée, rendez-vous sur votre navigateur à l'adresse fournie depuis ESXi afin d'atteindre ESXi Host Client.
 
-3) Connectez-vous avec le login :ROOT: et le mot de passe introduit lors de l'installation de ESXi.
+3) Connectez-vous avec le login `ROOT` et le mot de passe introduit lors de l'installation de ESXi.
 
 # Configuration dans VMWare
-Une fois la VM démarrée, il faudra créer de l'espace de stockage supplémentaire afin de pouvoir installer nos différentes VM centos.
+Une fois la VM démarrée, il faudra créer de l'espace de stockage supplémentaire afin de pouvoir installer nos différentes VM CentOs.
 
 Pour se faire : 
 - rendez vous dans les paramètres de votre VM (la VM ne doit pas forcément être éteinte).
@@ -28,10 +29,10 @@ Pour se faire :
 </details>
 
 # Configuration de ESXi
-Avant de créer nos VM centos, nous devons faire 2 choses : 
-1. Ajouter l'iso centos à ESXi.
-   * cliquez sur "Datastore browser"
-   * ensuite cliquez sur "Upload" et allez chercher l'iso sur votre disque.
+Avant de créer nos VM CentOs, nous devons faire 2 choses : 
+1. Ajouter l'iso CentOs à ESXi.
+   * cliquez sur `Datastore browser`
+   * ensuite cliquez sur `Upload` et allez chercher l'iso sur votre disque.
    * Vous devriez voir l'iso apparaitre en rafraîchissant la page.
 
    <details><summary>Voir les images pour vous aidez</summary>
@@ -44,3 +45,33 @@ Avant de créer nos VM centos, nous devons faire 2 choses :
    </details>
 
 2. Créer du datastore pour chaque VM souhaitée.
+   * Toujours dans `Storage`, cliquez sur `New Datastore`
+   * Choisissez un de vos disque que vous avez ajoutez dans VM Ware 
+   * Les disques seront visibles depuis le menu `Storage`
+
+   <details><summary>Voir les images pour vous aidez</summary>
+   
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/3650a8dd-899b-45aa-b6d1-2b71342c277f)
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/576d4e67-a457-4e3a-9618-78a15814fd92)
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/555ae941-66b0-483e-8302-471b2e78dd35)
+   </details>
+
+# Création des VM centOs
+Pour la création des VM CentOs, il vous faudra vous rendre dans le menu `Virtual Machines`: 
+* cliquez sur le bouton `Create /Register VM`
+* Choisissez le nom de votre VM et les OS de préférence (ici CentOs)
+* Choisissez le stockage que vous avez créé pour la VM en question
+* Ensuite, moment crucial, vous devez allé lui donner l'iso de CentOs.
+   * Allez dans les options de `cd/DVD Drive 1` et choissiez `Datastore ISO file`
+   * Enfin, choisissez votre ISO dans votre datastore.
+* Enfin, cliquez sur `FINISH`
+   <details><summary>Voir les images pour vous aidez</summary>
+   
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/971dae0c-0934-45a9-ab6b-03055972b027)
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/e930353a-35f4-4fbe-820b-f26d257451f5)
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/546418c4-2745-49e2-a1f4-95958595e62a)
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/c3d5b05b-2251-4b28-8df5-2ba038399788)
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/5f860781-21d8-4185-bd3d-31d044119185)
+   </details>
+
+# Configuration de la VM CentOs
