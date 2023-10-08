@@ -1,4 +1,4 @@
-# Table des matière : 
+# Table des matières : 
 - [installation de ESXi](#Installation-de-lhyperviseur-ESXi)
 - [Configuration dans VMWare](#Configuration-dans-VMWare)
 - [Configuration de ESXi](#Configuration-de-ESXi)
