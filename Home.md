@@ -2,7 +2,7 @@
 - installation de ESXi 
 - Configuration dans VMWare
 - Configuration de ESXi
-- 
+- Création des VM centos
 
 # Installation et découverte de l'hyperviseur ESXi
 Vous trouverez tous les ISO nécessaire dans le repo gitub de ce wiki.
