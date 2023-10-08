@@ -1,5 +1,7 @@
 # Découverte d'ESXi
 
+### Loïc Dero & Dylan Feron
+
 ## Table des matières : 
 - [installation de ESXi](#Installation-de-lhyperviseur-ESXi)
 - [Configuration dans VMWare](#Configuration-dans-VMWare)
