@@ -3,7 +3,7 @@
 ### Loïc Dero & Dylan Feron
 
 ## Table des matières : 
-- [installation de ESXi](#Installation-de-lhyperviseur-ESXi)
+- [Installation de ESXi](#Installation-de-lhyperviseur-ESXi)
 - [Configuration dans VMWare](#Configuration-dans-VMWare)
 - [Configuration de ESXi](#Configuration-de-ESXi)
 - [Création des VM CentOS](#Création-des-VM-CentOS)
