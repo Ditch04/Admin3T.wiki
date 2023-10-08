@@ -75,3 +75,4 @@ Pour la création des VM CentOs, il vous faudra vous rendre dans le menu `Virtua
    </details>
 
 # Configuration de la VM CentOs
+Une fois la VM créée, vous pouvez désormais la lancer
