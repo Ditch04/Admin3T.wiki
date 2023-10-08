@@ -1,11 +1,15 @@
+# Table des matière : 
+- installation de ESXi 
+- Configuration dans VMWare
+- Configuration de ESXi
+- 
+
 # Installation et découverte de l'hyperviseur ESXi
+Vous trouverez tous les ISO nécessaire dans le repo gitub de ce wiki.
 
-1. Démarrer l'hyperviseur ESXi sur votre machine virtuelle à l'aide des ISO
+1) Tous d'abord, créez une nouvelle VM depuis VMWare et choisiez l'ISO ESXi.
 
-2. Choisissez un mot de passe pour l'utilisateur root et confirmez celui-ci
+2) Une fois l'installation de ESXi terminer, rendez-vous sur votre navigateur à l'adresse fournie depuis ESXi.
 
-3. Connectez-vous en localhost à l'adresse IP fournie par ESXi
+3) Connectez-vous avec le login :ROOT: et le mot de passe introduit lors de l'installation de ESXi.
 
-3. Identifiez-vous afin d'accéder à ESXi
-
-4. 
