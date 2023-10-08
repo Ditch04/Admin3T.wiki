@@ -75,4 +75,12 @@ Pour la création des VM CentOs, il vous faudra vous rendre dans le menu `Virtua
    </details>
 
 # Configuration de la VM CentOs
-Une fois la VM créée, vous pouvez désormais la lancer
+Une fois la VM créée, vous pouvez désormais la lancer et nous allons configurer quelque petites choses : 
+* Tout d'abord, choisissez la langue
+* Ensuite, définissez le disque d'installation du système.
+* Enfin, créez un mot de passe pour le mode `root` (administrateur)
+   <details><summary>Voir les images pour vous aidez</summary> 
+
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/f50e937a-c023-4787-9252-515acb224329)
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/c21d21fc-fa20-476d-931b-abc59bd19b3d)
+   </details>
