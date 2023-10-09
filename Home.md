@@ -26,10 +26,10 @@ Pour se faire :
 - Une fois dans les paramètres, vous devez ajouter un disque de 48Gb minimum pour chaque VM (en l'occurence ici, on va en installer 3)
 <details><summary>Voir les images pour vous aider</summary>
 
-![image](https://raw.githubusercontent.com/Ditch04/Admin3T/main/assets/93133032/6ee3df6e-7d11-46f4-bfa3-b3d7b70d914f)
-![image](https://raw.githubusercontent.com/Ditch04/Admin3T/main/assets/93133032/958fb051-427b-4088-bb52-fe5bc9948fb0)
-![image](https://raw.githubusercontent.com/Ditch04/Admin3T/main/assets/93133032/073248e3-f83b-4b76-b4ee-609d460fbcf2)
-![image](https://raw.githubusercontent.com/Ditch04/Admin3T/main/assets/93133032/13f27540-b49e-49f1-8c74-bdf97694ff1f)
+![image](https://github.com/Ditch04/Admin3T/assets/93133032/6ee3df6e-7d11-46f4-bfa3-b3d7b70d914f)
+![image](https://github.com/Ditch04/Admin3T/assets/93133032/958fb051-427b-4088-bb52-fe5bc9948fb0)
+![image](https://github.com/Ditch04/Admin3T/assets/93133032/073248e3-f83b-4b76-b4ee-609d460fbcf2)
+![image](https://github.com/Ditch04/Admin3T/assets/93133032/13f27540-b49e-49f1-8c74-bdf97694ff1f)
 </details>
 
 
