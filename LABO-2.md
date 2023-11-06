@@ -1,4 +1,4 @@
-# Labo 2 : Installation Windows Server 
+# Installation Windows Server 
 
 ## Table des matières : 
 
