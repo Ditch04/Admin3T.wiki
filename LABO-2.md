@@ -145,6 +145,7 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
    * Renseignez un mot de passe et confirmez le. 
    * Passez les étapes suivantes jusqu'à ce qu'on vous demande le nom de domaine du NetBIOS, renseignez-le. 
    * Passez les étapes suivantes et procédez à l'installation. 
+   * Votre machine va redémarrer. 
 
    <details><summary> Voir les images pour vous aider </summary>
    
@@ -156,4 +157,20 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
    ![image42](https://github.com/Ditch04/Admin3T/assets/119525664/9ffec6a1-c887-4d9b-9fb6-490a7198e96f)
    ![image43](https://github.com/Ditch04/Admin3T/assets/119525664/759a47f0-c351-491a-9de4-a65a817e5fd3)
    </details>
+
+9. Vérifiez l'installation en tapant les commandes suivantes dans votre invité de commandes : `dcdiag` et `dcdiag /test:DNS`. 
+   Si tout se passe comme prévu, les test devraient passer et vous devriez voir ce qui suit. 
+   
+   <details><summary>dcdiag</summary>
+   
+   ![image44](https://github.com/Ditch04/Admin3T/assets/119525664/eb9ad8da-8183-4c26-96ae-77948e2d6acf)
+   </details>
+
+   <details><summary>dcdiag /test:DNS</summary>
+   
+   ![image45](https://github.com/Ditch04/Admin3T/assets/119525664/f3dcb8dc-844c-476d-b00a-99cb42844436)
+   </details>
+
+
+
 
