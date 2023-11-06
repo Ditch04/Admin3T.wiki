@@ -60,6 +60,22 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
    </summary>
 
 
+## Configuration du Windows Server 
+
+1. Déverrouillez votre nouveau Windows Server à l'aide des touches "Ctrl + Alt + Del". 
+
+   <details><summary> Voir les images pour vous aidez </summary>
+   
+   ![image14](https://github.com/Ditch04/Admin3T/assets/119525664/661e649f-1dd0-45a6-b95e-eadcf561c73e)
+   ![image15](https://github.com/Ditch04/Admin3T/assets/119525664/3faa6f69-4f4f-4d01-b18e-c1d6f7332637)
+   </details>
+
+2. Accédez ensuite au Server Manager pour configurer quelques points. 
+
+   <details><summary> Voir les images pour vous aidez </summary>
+   
+   ![image16](https://github.com/Ditch04/Admin3T/assets/119525664/8d51298d-bedd-4fbd-b07a-c4a7ff07545c)
+   </details>
 
 
 
