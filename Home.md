@@ -89,3 +89,15 @@ Une fois la VM créée, vous pouvez la lancer et configurer les points suivants 
    ![image](https://github.com/Ditch04/Admin3T/assets/93133032/f50e937a-c023-4787-9252-515acb224329)
    ![image](https://github.com/Ditch04/Admin3T/assets/93133032/c21d21fc-fa20-476d-931b-abc59bd19b3d)
    </details>
+
+
+# Installation Windows Server 
+
+## Table des matières : 
+
+
+## Accès à l'ESXi
+Pour commencer, accédez à l'interface de gestion de votre ESXi 
+
+## Configuration réseau de l'ESXi
+
