@@ -7,7 +7,7 @@
 
 ## Accès à l'ESXi
 Pour commencer, accédez à l'interface de gestion de votre ESXi 
-<details><summary> Voir les images pour vous aidez </summary>
+<details><summary> Voir les images pour vous aider </summary>
 
 ![image1](https://github.com/Ditch04/Admin3T/assets/119525664/3dbac6dc-43c5-4f46-94ae-f3bea080252f) 
 </details>
@@ -16,7 +16,7 @@ Pour commencer, accédez à l'interface de gestion de votre ESXi
 ## Installation du serveur Windows Server
 1. La première étape consiste à installer votre serveur Windows sur votre ESXi. 
 Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de disque. 
-   <details><summary> Voir les images pour vous aidez </summary>
+   <details><summary> Voir les images pour vous aider </summary>
 
    ![image2](https://github.com/Ditch04/Admin3T/assets/119525664/bea69b3f-5bb0-4460-9d94-a5f77affe508)
    ![image3](https://github.com/Ditch04/Admin3T/assets/119525664/f1aa1aeb-3219-42c5-bcb0-d922fb4e4266)
@@ -27,7 +27,7 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
 
 
 2. Commencez ensuite l'installation à l'aide de l'ISO disponible dans le datastore ISO (fichier 'SERVER_EVAL_x64FRE_en-us.iso').
-   <details><summary> Voir les images pour vous aidez </summary>
+   <details><summary> Voir les images pour vous aider </summary>
 
    ![image7](https://github.com/Ditch04/Admin3T/assets/119525664/c5de1811-2245-4df2-98cc-55f38db119a4)
    ![image9](https://github.com/Ditch04/Admin3T/assets/119525664/acd53b1f-b165-40a3-a8c4-862b7aea57dd)
@@ -36,7 +36,7 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
 
 3. Choisissez la version standard de Windows Server avec l'option 'Desktop Expérience' pour bénéficier d'une interface graphique.
 
-   <details><summary> Voir les images pour vous aidez </summary>
+   <details><summary> Voir les images pour vous aider </summary>
 
    ![image8](https://github.com/Ditch04/Admin3T/assets/119525664/419fda5a-844e-4145-8d4a-3e1f1ad80817)
    </details>
@@ -44,7 +44,7 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
 
 4. Sélectionnez l'installation 'Custom' puis le disque où vous souhaitez l'installer, votre username et mot de passe. 
 
-   <details><summary> Voir les images pour vous aidez </summary>
+   <details><summary> Voir les images pour vous aider </summary>
 
    ![image10](https://github.com/Ditch04/Admin3T/assets/119525664/d859e0a3-86c6-43dc-86fc-75fd289d737d)
    ![image11](https://github.com/Ditch04/Admin3T/assets/119525664/4a6dd738-0c22-468e-ac68-b90898fca88a)
@@ -54,7 +54,7 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
 
 5. Vous devriez ensuite arriver sur l'écran verrouillé de votre nouvelle machine Window Server. 
 
-   <details><summary> Voir les images pour vous aidez </summary>
+   <details><summary> Voir les images pour vous aider </summary>
 
    ![image14](https://github.com/Ditch04/Admin3T/assets/119525664/d84f2fcf-a884-42f4-8dfb-e28f4cc282f4)
    </summary>
@@ -64,7 +64,7 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
 
 1. Déverrouillez votre nouveau Windows Server à l'aide des touches "Ctrl + Alt + Del". 
 
-   <details><summary> Voir les images pour vous aidez </summary>
+   <details><summary> Voir les images pour vous aider </summary>
    
    ![image14](https://github.com/Ditch04/Admin3T/assets/119525664/661e649f-1dd0-45a6-b95e-eadcf561c73e)
    ![image15](https://github.com/Ditch04/Admin3T/assets/119525664/3faa6f69-4f4f-4d01-b18e-c1d6f7332637)
@@ -72,10 +72,43 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
 
 2. Accédez ensuite au Server Manager pour configurer quelques points. 
 
-   <details><summary> Voir les images pour vous aidez </summary>
+   <details><summary> Voir les images pour vous aider </summary>
    
    ![image16](https://github.com/Ditch04/Admin3T/assets/119525664/8d51298d-bedd-4fbd-b07a-c4a7ff07545c)
    </details>
+
+3. Changez le nom de votre serveur de manière à le reconnaitre. 
+ 
+   <details><summary> Voir les images pour vous aider </summary>
+
+   ![image17](https://github.com/Ditch04/Admin3T/assets/119525664/e914d984-5e07-4fdb-8770-2349c27920d0)
+   ![image18](https://github.com/Ditch04/Admin3T/assets/119525664/cad5df16-92aa-4783-9e9e-566184f84196)
+   </details>
+
+4. Appliquez les changements. Vous devez ensuite redémarrer votre machine afin de rendre ces paramètres actifs. 
+
+   <details><summary> Voir les images pour vous aider </summary>
+
+   ![image20](https://github.com/Ditch04/Admin3T/assets/119525664/46f6fb33-7ade-457f-b735-bae7e62e4fcd)
+   ![image19](https://github.com/Ditch04/Admin3T/assets/119525664/4a2aa392-9611-42c2-b6e9-c076fe7fdd98)
+   </details>
+
+5. Une fois votre machine redémarrée, accédez aux réglages du fuseau horaire et sélectionnez celui qui correspond au vôtre. 
+
+   <details><summary> Voir les images pour vous aider </summary>
+
+   ![image21](https://github.com/Ditch04/Admin3T/assets/119525664/fe6e66d3-2170-4b4d-a704-5f8095552509)
+   ![image23](https://github.com/Ditch04/Admin3T/assets/119525664/42088e03-e210-4707-a069-1c33175bfe7f)
+   ![image22](https://github.com/Ditch04/Admin3T/assets/119525664/63c30d43-e15f-46f6-96e6-99ee4d479a9d)
+   </details>
+
+6. Vous allez ensuite configurer l'adressage IP de votre serveur. 
+
+   <details><summary> Voir les images pour vous aider </summary>
+
+   
+
+
 
 
 
