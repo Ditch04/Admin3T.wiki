@@ -1,4 +1,4 @@
-# Labo 1 : Découverte d'ESXi
+# Découverte d'ESXi
 
 ### Loïc Dero & Dylan Feron
 
