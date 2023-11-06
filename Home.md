@@ -1,4 +1,4 @@
-# Découverte d'ESXi
+# Labo 1 : Découverte d'ESXi
 
 ### Loïc Dero & Dylan Feron
 
@@ -91,7 +91,7 @@ Une fois la VM créée, vous pouvez la lancer et configurer les points suivants 
    </details>
 
 
-# Installation Windows Server 
+# Labo 2 : Installation Windows Server 
 
 ## Table des matières : 
 
