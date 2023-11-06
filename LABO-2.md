@@ -102,11 +102,13 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
    ![image22](https://github.com/Ditch04/Admin3T/assets/119525664/63c30d43-e15f-46f6-96e6-99ee4d479a9d)
    </details>
 
-6. Vous allez ensuite configurer l'adressage IP de votre serveur. 
+6. Vous allez ensuite configurer l'adressage statique de votre serveur. Cliquez sur 
+   
 
    <details><summary> Voir les images pour vous aider </summary>
-
    
+   ![image24](https://github.com/Ditch04/Admin3T/assets/119525664/124ba8ce-a907-4ef8-8d4b-523010e6e403)
+
 
 
 
