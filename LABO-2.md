@@ -115,7 +115,7 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
    </details>
 
 
-
+7. 
 
 
 
