@@ -102,12 +102,25 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
    ![image22](https://github.com/Ditch04/Admin3T/assets/119525664/63c30d43-e15f-46f6-96e6-99ee4d479a9d)
    </details>
 
-6. Vous allez ensuite configurer l'adressage statique de votre serveur. Cliquez sur 
+6. Vous allez ensuite configurer l'adressage statique de votre serveur, dans le paramètre 'Ethernet0'. Lors de votre clique, une nouvelle fenêtre s'ouvre, faites un clic droit sur 'Ethernet0' et accédez aux 'Properties'. Sélectionnez l'IPv4 et cliquez sur Properties. Sélectionnez 'Use the following IP address' et configurez l'adressage statique. L'adresse du DNS est la même que celle de la machine.
    
 
    <details><summary> Voir les images pour vous aider </summary>
    
    ![image24](https://github.com/Ditch04/Admin3T/assets/119525664/124ba8ce-a907-4ef8-8d4b-523010e6e403)
+   ![image25](https://github.com/Ditch04/Admin3T/assets/119525664/34dd67be-ea84-4489-92cd-c7ce954da530)
+   ![image26](https://github.com/Ditch04/Admin3T/assets/119525664/7abd9725-1bb6-4134-b1ef-ccb3ef93b5e0)
+   ![image27](https://github.com/Ditch04/Admin3T/assets/119525664/4b412edc-c3fe-462c-8d72-b2321aa39492)
+   ![image28](https://github.com/Ditch04/Admin3T/assets/119525664/8d335c4d-7597-406d-9a2b-b3945218a733)
+
+
+
+
+
+
+
+
+
 
 
 
