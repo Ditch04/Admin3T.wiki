@@ -172,5 +172,31 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
    </details>
 
 
+## Réponses aux questions 
+
+__1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?__
+
+_La OU est une unité de gestion dans une Active Directory (AD), elle permet la hiérarchisation et l'organisation des objets AD. Elle sert aussi à créer des structures opérationnelles logique ainsi qu'à appliquer des stratégies de sécurité de groupe à des ensembles spécifiques objets._
+
+__2. Qu’est-ce qu’une GPO? A quoi ça sert?__
+
+_Les Group Policy Object sont des object d'Active Directory qui permetent de définir des paramètres de configuration, de sécurité de gestion pour les utilisateurs et les ordinateurs au seins d'un domaine. Les GPO facilitent la gestion centralisée des paramètres d'un réseau._
 
 
+__3. Dans les User Groups, quelle est la différence entre un Security Group et un
+Distribution group? Quels sont les scopes possible d’un Security Group et à quoi
+correspond chaque scope?__
+
+_Les Sécurity Groups sont pricipalement utilisés pour gérer les autorisations et l'accès aux ressources, tandis que les Distribution Groups sont utilisés pour simplifier l'envoi d'e-mail à un groupe à un groupe de personnes. Les scopes globaux et universels déterminent l'étendue de la portée des groupes dans des environnements Active Directory complexes._
+
+___Resources___
+
+* Site de [Techtarget](https://www.techtarget.com/searchwindowsserver/definition/organizational-unit-OU) sur les Organisational Unit, consulté le 5-11-23.
+* Article d'[IBM](https://www.ibm.com/docs/en/ftmswsfz300?topic=concepts-organizational-unit) sur les Organisational Unit, consulté le 5-11-23.
+* Information de [Microsoft](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/policy/group-policy-objects) sur les GPO, consulté le 5-11-23.
+* Article de [Varonis](https://www.varonis.com/blog/group-policy-objects) sur les GPO, consulté le 5-11-23.
+* Article de [Netwrix](https://blog.netwrix.com/group-policy/) sur les GPO, consulté le 5-11-23.
+* [Vidéo YOUTUBE](https://www.youtube.com/watch?v=nhW-0qZzjy4&pp=ygUfbGVzIGJhc2VzIGRlIGwnYWN0aXZlIGRpcmVjdG9yeQ%3D%3D) sur les bases des Active Directory, consulté le 5-11-23.
+* Information de [Microsoft](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/compare-groups?view=o365-worldwide) sur la comparaison entre diférent groupes de l'AD, consulté le 5-11-23.
+* Article de comparaison des deux groupes de [Netwrix](https://blog.netwrix.com/2023/04/28/active-directory-security-groups-vs-distribution-groups/), consulté le 5-11-23.
+* Documentation d'[AWS](https://docs.aws.amazon.com/fr_fr/vpc/latest/userguide/security-groups.html) sur les groupes d'une AD, consulté le 5-11-23.
