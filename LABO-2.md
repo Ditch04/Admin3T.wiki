@@ -23,9 +23,47 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
 ![image4](https://github.com/Ditch04/Admin3T/assets/119525664/ca5c4232-78b4-4d12-9685-00963260408b)
 ![image5](https://github.com/Ditch04/Admin3T/assets/119525664/aba61eaf-6e05-4577-aa62-1fd435b8f7d4)
 ![image6](https://github.com/Ditch04/Admin3T/assets/119525664/de4d7ad9-89c5-45bc-a4a0-477242baa903)
-![image7](https://github.com/Ditch04/Admin3T/assets/119525664/c5de1811-2245-4df2-98cc-55f38db119a4)
-
 </details>
+
+
+Commencez ensuite l'installation à l'aide de l'ISO disponible dans le datastore ISO (fichier 'SERVER_EVAL_x64FRE_en-us.iso').
+<details><summary> Voir les images pour vous aidez </summary>
+
+![image7](https://github.com/Ditch04/Admin3T/assets/119525664/c5de1811-2245-4df2-98cc-55f38db119a4)
+![image9](https://github.com/Ditch04/Admin3T/assets/119525664/acd53b1f-b165-40a3-a8c4-862b7aea57dd)
+</details> 
+
+
+Choisissez la version standard de Windows Server avec l'option 'Desktop Expérience' pour bénéficier d'une interface graphique.
+
+<details><summary> Voir les images pour vous aidez </summary>
+
+![image8](https://github.com/Ditch04/Admin3T/assets/119525664/419fda5a-844e-4145-8d4a-3e1f1ad80817)
+</details>
+
+
+Sélectionnez l'installation 'Custom' puis le disque où vous souhaitez l'installer, votre username et mot de passe. 
+
+<details><summary> Voir les images pour vous aidez </summary>
+
+![image10](https://github.com/Ditch04/Admin3T/assets/119525664/d859e0a3-86c6-43dc-86fc-75fd289d737d)
+![image11](https://github.com/Ditch04/Admin3T/assets/119525664/4a6dd738-0c22-468e-ac68-b90898fca88a)
+![image12](https://github.com/Ditch04/Admin3T/assets/119525664/875e4165-3c78-4c75-aa7f-5e9da813a970)
+![image13](https://github.com/Ditch04/Admin3T/assets/119525664/c980a27a-b4e1-4645-8b63-6488294ccfdf)
+</details>
+
+
+Vous devriez ensuite arriver sur l'écran verrouillé de votre nouvelle machine Window Server. 
+
+<details><summary> Voir les images pour vous aidez </summary>
+
+![image14](https://github.com/Ditch04/Admin3T/assets/119525664/d84f2fcf-a884-42f4-8dfb-e28f4cc282f4)
+</summary>
+
+
+
+
+
 
 
 
