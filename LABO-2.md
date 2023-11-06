@@ -112,6 +112,7 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
    ![image26](https://github.com/Ditch04/Admin3T/assets/119525664/7abd9725-1bb6-4134-b1ef-ccb3ef93b5e0)
    ![image27](https://github.com/Ditch04/Admin3T/assets/119525664/4b412edc-c3fe-462c-8d72-b2321aa39492)
    ![image28](https://github.com/Ditch04/Admin3T/assets/119525664/8d335c4d-7597-406d-9a2b-b3945218a733)
+   </details>
 
 
 
