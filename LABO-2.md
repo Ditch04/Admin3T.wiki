@@ -115,7 +115,28 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
    </details>
 
 
-7. 
+7. Vous allez configurer les rôles que votre serveur va tenir ainsi que les features. 
+   * Rendez-vous dans le dashboard et cliquez sur `add roles and features`. 
+   * Sélectionnez `Role-based or feature-based installation`. 
+   * Choisissez votre serveur depuis le server pool.
+   * Cochez les rôles que votre serveur doit occuper : `DHCP Server`, `DNS Server`, `Active Directory Domain Services` et `File and storage services`.
+   * Passez ensuite les étapes suivantes et pour finir, installez. 
+
+   <details><summary> Voir les images pour vous aider </summary>
+
+   ![image31](https://github.com/Ditch04/Admin3T/assets/119525664/be58e31d-29c4-4946-9979-8a9eefa57a8d)
+   ![image32](https://github.com/Ditch04/Admin3T/assets/119525664/c4bd35b9-e080-460e-a45f-401e29edd6b9)
+   ![image33](https://github.com/Ditch04/Admin3T/assets/119525664/7a46cdc9-1247-4b73-b9e0-eea5e3403dd5)
+   ![image34](https://github.com/Ditch04/Admin3T/assets/119525664/80f62521-8cfe-434a-831b-6741fc89b010)
+   ![image35](https://github.com/Ditch04/Admin3T/assets/119525664/e8e2d76e-36af-41eb-8684-f450930aa273)
+   </details>
+   
+   <details><summary>Si tout s'est passé comme prévu, vous devriez voir ceci.</summary> 
+
+   ![image36](https://github.com/Ditch04/Admin3T/assets/119525664/2bb86a99-42f4-45e8-8f5a-510f43bda701)
+   </details>
+
+
 
 
 
