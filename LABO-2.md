@@ -137,18 +137,23 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
    </details>
 
 
+8. Promouvez votre serveur en tant que Domain Controller.
+   * Cliquez sur le drapeau en haut à droite 
+![Drapeau](https://github.com/Ditch04/Admin3T/assets/119525664/0d03d169-368b-4048-92fd-28b692c4ce8e)
+, puis sur `Promote this server to a domain controller`.
+   * Sélectionnez ensuite `Add a new forest` et renseignez votre nom de domaine dans le champs prévu pour et passez à l'étape suivante.
+   * Renseignez un mot de passe et confirmez le. 
+   * Passez les étapes suivantes jusqu'à ce qu'on vous demande le nom de domaine du NetBIOS, renseignez-le. 
+   * Passez les étapes suivantes et procédez à l'installation. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+   <details><summary> Voir les images pour vous aider </summary>
+   
+   ![image37](https://github.com/Ditch04/Admin3T/assets/119525664/999df017-7c80-4707-87cd-0778f71cc242)
+   ![image38](https://github.com/Ditch04/Admin3T/assets/119525664/fc60c59c-fe29-4fdc-95cf-1d3043a6d479)
+   ![image39](https://github.com/Ditch04/Admin3T/assets/119525664/88e2b406-0cf4-4d30-af45-32162439e693)
+   ![image40](https://github.com/Ditch04/Admin3T/assets/119525664/5f1ae386-d87d-40bc-bece-404316d162f7)
+   ![image41](https://github.com/Ditch04/Admin3T/assets/119525664/1ca71c18-65ee-4332-9325-2ceaba9f16b3)
+   ![image42](https://github.com/Ditch04/Admin3T/assets/119525664/9ffec6a1-c887-4d9b-9fb6-490a7198e96f)
+   ![image43](https://github.com/Ditch04/Admin3T/assets/119525664/759a47f0-c351-491a-9de4-a65a817e5fd3)
+   </details>
 
