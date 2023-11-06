@@ -60,7 +60,7 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
    </summary>
 
 
-## Réponse aux questions 
+## Réponses aux questions 
 __1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?__
 
 test
