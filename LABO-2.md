@@ -26,7 +26,7 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
    </details>
 
 
-2. Commencez ensuite l'installation à l'aide de l'ISO disponible dans le datastore ISO (fichier 'SERVER_EVAL_x64FRE_en-us.iso').
+2. Commencez ensuite l'installation à l'aide de l'ISO disponible dans le `datastore ISO` (fichier `SERVER_EVAL_x64FRE_en-us.iso`).
    <details><summary> Voir les images pour vous aider </summary>
 
    ![image7](https://github.com/Ditch04/Admin3T/assets/119525664/c5de1811-2245-4df2-98cc-55f38db119a4)
@@ -34,7 +34,7 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
    </details> 
 
 
-3. Choisissez la version standard de Windows Server avec l'option 'Desktop Expérience' pour bénéficier d'une interface graphique.
+3. Choisissez la version standard de Windows Server avec l'option `Desktop Expérience` pour bénéficier d'une interface graphique.
 
    <details><summary> Voir les images pour vous aider </summary>
 
@@ -42,7 +42,7 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
    </details>
 
 
-4. Sélectionnez l'installation 'Custom' puis le disque où vous souhaitez l'installer, votre username et mot de passe. 
+4. Sélectionnez l'installation `Custom` puis le disque où vous souhaitez l'installer, votre username et mot de passe. 
 
    <details><summary> Voir les images pour vous aider </summary>
 
@@ -62,7 +62,7 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
 
 ## Configuration du Windows Server 
 
-1. Déverrouillez votre nouveau Windows Server à l'aide des touches "Ctrl + Alt + Del". 
+1. Déverrouillez votre nouveau Windows Server à l'aide des touches `Ctrl + Alt + Del`. 
 
    <details><summary> Voir les images pour vous aider </summary>
    
@@ -102,7 +102,7 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
    ![image22](https://github.com/Ditch04/Admin3T/assets/119525664/63c30d43-e15f-46f6-96e6-99ee4d479a9d)
    </details>
 
-6. Vous allez ensuite configurer l'adressage statique de votre serveur, dans le paramètre 'Ethernet0'. Lors de votre clique, une nouvelle fenêtre s'ouvre, faites un clic droit sur 'Ethernet0' et accédez aux 'Properties'. Sélectionnez l'IPv4 et cliquez sur Properties. Sélectionnez 'Use the following IP address' et configurez l'adressage statique. L'adresse du DNS est la même que celle de la machine.
+6. Vous allez ensuite configurer l'adressage statique de votre serveur, dans le paramètre `Ethernet0`. Lors de votre clic, une nouvelle fenêtre s'ouvre, faites un clic droit sur `Ethernet0` et accédez aux `Properties`. Sélectionnez l'IPv4 et cliquez sur Properties. Sélectionnez `Use the following IP address` et configurez l'adressage statique. L'adresse du DNS est la même que celle de la machine.
    
 
    <details><summary> Voir les images pour vous aider </summary>
