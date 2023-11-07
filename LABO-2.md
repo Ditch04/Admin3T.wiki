@@ -176,18 +176,18 @@ Créez une machine virtuelle en lui attribuant 2 coeurs, 2Go de RAM et 50 Go de 
 
 __1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?__
 
-_La OU est une unité de gestion dans une Active Directory (AD), elle permet la hiérarchisation et l'organisation des objets AD. Elle sert aussi à créer des structures opérationnelles logique ainsi qu'à appliquer des stratégies de sécurité de groupe à des ensembles spécifiques objets._
+_La OU est une unité de gestion dans une Active Directory (AD), elle permet la hiérarchisation et l'organisation des objets AD. Elle sert aussi à créer des structures opérationnelles logiques ainsi qu'à appliquer des stratégies de sécurité de groupe à des ensembles spécifiques objets._
 
 __2. Qu’est-ce qu’une GPO? A quoi ça sert?__
 
-_Les Group Policy Object sont des object d'Active Directory qui permetent de définir des paramètres de configuration, de sécurité de gestion pour les utilisateurs et les ordinateurs au seins d'un domaine. Les GPO facilitent la gestion centralisée des paramètres d'un réseau._
+_Les Group Policy Object sont des object d'Active Directory qui permettent de définir des paramètres de configuration, de sécurité de gestion pour les utilisateurs et les ordinateurs au seins d'un domaine. Les GPO facilitent la gestion centralisée des paramètres d'un réseau._
 
 
 __3. Dans les User Groups, quelle est la différence entre un Security Group et un
 Distribution group? Quels sont les scopes possible d’un Security Group et à quoi
 correspond chaque scope?__
 
-_Les Sécurity Groups sont pricipalement utilisés pour gérer les autorisations et l'accès aux ressources, tandis que les Distribution Groups sont utilisés pour simplifier l'envoi d'e-mail à un groupe à un groupe de personnes. Les scopes globaux et universels déterminent l'étendue de la portée des groupes dans des environnements Active Directory complexes._
+_Les Sécurity Groups sont pricipalement utilisés pour gérer les autorisations et l'accès aux ressources, tandis que les Distribution Groups sont utilisés pour simplifier l'envoi d'e-mail à un groupe de personnes. Les scopes globaux et universels déterminent l'étendue de la portée des groupes dans des environnements Active Directory complexes._
 
 ___Resources___
 
