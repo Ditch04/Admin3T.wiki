@@ -45,6 +45,16 @@ Renseignez les informations de votre nouvel utilisateur en remplissant les champ
 
 5. Vous allez maintenant ajouter l'utilisateur que vous avez créé, dans le groupe nouvellement créé. Pour cela, faites un clic droit sur votre utilisateur, et cliquez sur `Add to a group...`. Localisez ensuite l'OU _"Groupes"_ et dans la zone _“enter the object names to select”_, renseignez le nom du groupe que vous avez créé précédemment. 
 
+<details><summary>Cliquez pour voir les images d'aide</summary>
 
+![image10](https://github.com/Ditch04/Admin3T/assets/119525664/29cb2791-f86d-4725-83fe-50f2524fa961)
+![image11](https://github.com/Ditch04/Admin3T/assets/119525664/be4a2963-f9ef-46ee-a6fc-4abd117039d7)
+![image12](https://github.com/Ditch04/Admin3T/assets/119525664/c7513874-029c-417d-b93b-130cba94955d)
+</details>
+
+<details><summary>Si vous avez bien procédé, vous devriez avoir un message confirmant l'ajout de votre utilisateur au groupe.</summary>
+
+![image13](https://github.com/Ditch04/Admin3T/assets/119525664/30149c76-66fd-407f-8cc8-f08c101264a5)
+</summary>
 
 
