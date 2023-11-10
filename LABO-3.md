@@ -57,4 +57,3 @@ Renseignez les informations de votre nouvel utilisateur en remplissant les champ
 ![image13](https://github.com/Ditch04/Admin3T/assets/119525664/30149c76-66fd-407f-8cc8-f08c101264a5)
 </summary>
 
-
