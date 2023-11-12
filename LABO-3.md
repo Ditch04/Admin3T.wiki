@@ -1,6 +1,6 @@
 # Gestion de l'Active Directory
 
-Dylan Feron && Loïc Dero
+### Dylan Feron && Loïc Dero
 
 ## Création des Organizational Units
 
