@@ -1,3 +1,7 @@
+# Gestion de l'Active Directory
+
+Dylan Feron && Loïc Dero
+
 ## Création des Organizational Units
 
 1. Dans le server manager de votre Windows Server, ouvrez le menu `Tools` se trouvant en haut à droite de l'écran et sélectionnez `Active Directory Users and Computer`. Vous allez y gérer les objets de l'Active Directory, à savoir les utilisateurs, groupes et machines. 
