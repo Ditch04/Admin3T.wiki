@@ -62,3 +62,26 @@
    ![image13](https://github.com/Ditch04/Admin3T/assets/119525664/30149c76-66fd-407f-8cc8-f08c101264a5)
    </summary>
 
+
+6. Vous allez maintenant joindre votre Windows Client au domaine. Pour ce faire : 
+   * accédez au panneau de configuration de votre Client Windows. 
+   * Cliquez ensuite sur `System and Security` puis sur `System`, scrollez tout en as de la page et dans les _related settings_, cliquez sur `Rename this PC (advanced)`. 
+   * Un nouvel onglet s'ouvre, cliquez sur le bouton `Change` pour lui renseigner le domaine. 
+   * Donnez un nom à votre ordinateur et sélectionnez Member of `Domain`, renseignez-y le nom du domaine. 
+   * Cliquez sur OK, un onglet s'ouvre, vous devrez y renseigner un user qui a les droits ainsi que son mot de passe. 
+   * Votre machine va ensuite redémarrer pour appliquer ces changements. 
+ 
+   <details><summary>Cliquez pour voir les images d'aide</summary>
+
+   ![image14](https://github.com/Ditch04/Admin3T/assets/119525664/1fd86049-60b8-4fe7-8ef8-c38886ce2a19)
+   ![image15](https://github.com/Ditch04/Admin3T/assets/119525664/409bec09-da41-4e5e-bccd-e57412ba80b1)
+   ![image16](https://github.com/Ditch04/Admin3T/assets/119525664/58c56f90-e6de-44bc-b7ea-d08fe4e191ca)
+   ![image17](https://github.com/Ditch04/Admin3T/assets/119525664/ae6ddfc7-73dd-494f-af2d-a80306f096c2)
+   ![image18](https://github.com/Ditch04/Admin3T/assets/119525664/bf517346-886b-4bdf-b732-1e8f0f48969a)
+   ![image19](https://github.com/Ditch04/Admin3T/assets/119525664/986ecaa9-c315-4781-bbc4-77101da3a041)
+   ![image20](https://github.com/Ditch04/Admin3T/assets/119525664/4b1bb5d0-ebc8-4e50-993c-2f16507905be)
+   </details>
+
+
+
+
