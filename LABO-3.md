@@ -82,6 +82,25 @@
    ![image20](https://github.com/Ditch04/Admin3T/assets/119525664/4b1bb5d0-ebc8-4e50-993c-2f16507905be)
    </details>
 
+   Vous devriez maintenant retrouver votre machine dans la console ADUC de votre Windows Server. Elle se trouve dans le Container `Computers`. Déplacez-la dans l'OU créée précédemment : `Ordinateurs`. Clic droit sur la machine, cliquez sur `Move` et sélectionnez l'OU `Ordinateurs` dans l'onglet qui s'ouvre. 
+ 
+   <details><summary>Cliquez pour voir les images d'aide</summary>
+
+   ![image21](https://github.com/Ditch04/Admin3T/assets/119525664/c88053af-0829-4703-8011-c3329e772060)
+   ![image23](https://github.com/Ditch04/Admin3T/assets/119525664/7970d041-1687-4252-8f12-6bb3136aa49a)
+   ![image24](https://github.com/Ditch04/Admin3T/assets/119525664/2d2aab85-59cb-4f71-9b7e-f0796762285c)
+   </details>
+
+   <details><summary>Si vous avez procédé correctement, votre machine se trouve dans l'OU `Ordinateurs`.</summary>
+   
+   ![image25](https://github.com/Ditch04/Admin3T/assets/119525664/8652fdc4-1267-4f7e-8fe6-473a50d68946)
+   </details>
+
+   Vérifiez maintenant que vous pouvez vous connecter sur le poste client avec votre compte d'administrateur de domaine. 
+
+
+## Gestion de domaine
+
 
 
 
