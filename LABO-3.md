@@ -1,4 +1,4 @@
-# Gestion de l'Active Directory
+# Active Directory
 
 ### Dylan Feron && Loïc Dero
 
