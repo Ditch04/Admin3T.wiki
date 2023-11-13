@@ -1,6 +1,6 @@
 # Active Directory
 
-### Dylan Feron && Loïc Dero
+> Auteurs : Dylan Feron && Loïc Dero
 
 ## Création des Organizational Units
 
@@ -16,7 +16,7 @@
    - groupes
    - ordinateurs
 
-   Pour ce faire, faites un clic droit dans la zone de la racine de votre racine, sélectionnez ensuite `New`, puis `Organizational Unit`.
+   Pour ce faire, faites un [clic droit](https://www.youtube.com/watch?v=hBkYPwdO7Rk) dans la zone de la racine de votre racine, sélectionnez ensuite `New`, puis `Organizational Unit`.
    <details><summary>Cliquez pour voir les images d'aide</summary>
 
    ![image2](https://github.com/Ditch04/Admin3T/assets/119525664/c8e76b62-9f52-4be7-ae3f-a836175de868)
@@ -27,7 +27,7 @@
    ![image3](https://github.com/Ditch04/Admin3T/assets/119525664/84e81d44-ce0a-490e-867c-f532a4ca33fd)
    </details>
 
-3. Accédez à l'OU `Utilisateurs`, vous allez y créer un nouvel utilisateur. A l'aide d'un clic droit dans la zone blanche, sélectionnez `New` puis `User`.
+3. Accédez à l'OU `Utilisateurs`, vous allez y créer un nouvel utilisateur. A l'aide d'un clic droit dans le champs libre, sélectionnez `New` puis `User`.
    <details><summary>Cliquez pour voir les images d'aide</summary>
 
    ![image4](https://github.com/Ditch04/Admin3T/assets/119525664/d23795e1-ad99-4990-8c43-3b31d03f7897)
@@ -100,7 +100,36 @@
 
 
 ## Gestion de domaine
+Nous allons maintenant définir quelques règles qui vont s'appliquer à tout le domaine en créant une Group Policy Object (GPO).
 
+1. Vous allez tout d'abord créer une nouvelle Group Policy Object (GPO).
+   * Sur votre Windows Server, accédez au menu `Group Policy Management` dans les Tools du Server Manager. 
+   * Rendez-vous dans le "dossier" `Group Policy Object` se trouvant dans la racine de votre domaine 
+   * Créez une nouvelle GPO : à l'aide d'un clic droit dans le champs libre, sélectionnez `New` et nommez votre nouvelle GPO
+
+   <details><summary>Cliquez pour voir les images d'aide</summary>
+
+   ![image26](https://github.com/Ditch04/Admin3T/assets/119525664/f9fb7a06-c098-4d98-9289-207c019b0fe5)
+   ![image27](https://github.com/Ditch04/Admin3T/assets/119525664/f789a005-f09c-44ca-a93f-ed58a9f4ba76)
+   ![image28](https://github.com/Ditch04/Admin3T/assets/119525664/735f4574-2b46-4399-b571-2058cd0c92a0)
+   </details>
+
+2. Vous allez maintenant configurer cette GPO afin de rendre les paramètres NTP accessibles à toutes nouvelles machines.
+   * Clic droit sur la nouvelle GPO > `Edit`
+   * Accédez ensuite au dossier `Time Providers` se trouvant au chemin suivant : Computer Configuration > Administrative Templates > System > Windows Time Service > Time Providers
+   * Sélectionnez `Enable Windows NTP Client`
+   * Rendez ces paramètres `Enable` et confirmez en cliquant sur `Apply`
+   
+   <details><summary>Cliquez pour voir les images d'aide</summary>
+   ![image29](https://github.com/Ditch04/Admin3T/assets/119525664/859e0d41-7d45-4b85-a01e-55b2a0d967d5)
+   ![image30](https://github.com/Ditch04/Admin3T/assets/119525664/02f3773b-a4fc-4dfd-afb2-14f73a897cdd)  
+   ![image31](https://github.com/Ditch04/Admin3T/assets/119525664/863ce3ee-c239-4311-ad46-4613f908e16b)
+   </details>
+
+3. Toujours dans la configuration de cette GPO, vous allez définir une politique de complexité des mots de passe. 
+   * Accédez au dossier `Password Policy` se trouvant suivant ce chemin : Policies > Security Policy > Password Policy
+   * Cliquez sur `Password must meet complexity requirements`
+   * Sélectionnez `Enabled`
 
 
 
