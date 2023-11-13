@@ -41,7 +41,7 @@
    ![image7](https://github.com/Ditch04/Admin3T/assets/119525664/89bfb878-0552-421d-ae15-958d8e687b1a)
    </details>
 
-4. Accédez à l'OU `Groupes` cette fois, vous allez y créer un nouveau groupe. Toujours à l'aide d'un clic droit, sélectionnez `New` puis `Group`. Renseignez ensuite le nom du groupe. 
+4. Accédez à l'OU `Groupes` cette fois, vous allez y créer un nouveau groupe. Toujours à l'aide d'un clic droit, sélectionnez `New` puis `Group`. Renseignez ensuite le nom du groupe.
    <details><summary>Cliquez pour voir les images d'aide</summary>
 
    ![image8](https://github.com/Ditch04/Admin3T/assets/119525664/de0537d5-8f19-4777-b8c1-0508a28da6fd)
@@ -49,7 +49,6 @@
    </details>
 
 5. Vous allez maintenant ajouter l'utilisateur que vous avez créé, dans le groupe nouvellement créé. Pour cela, faites un clic droit sur votre utilisateur, et cliquez sur `Add to a group...`. Localisez ensuite l'OU _"Groupes"_ et dans la zone _“enter the object names to select”_, renseignez le nom du groupe que vous avez créé précédemment. 
-
    <details><summary>Cliquez pour voir les images d'aide</summary>
 
    ![image10](https://github.com/Ditch04/Admin3T/assets/119525664/29cb2791-f86d-4725-83fe-50f2524fa961)
@@ -70,7 +69,6 @@
    * Donnez un nom à votre ordinateur et sélectionnez Member of `Domain`, renseignez-y le nom du domaine. 
    * Cliquez sur OK, un onglet s'ouvre, vous devrez y renseigner un user qui a les droits ainsi que son mot de passe. 
    * Votre machine va ensuite redémarrer pour appliquer ces changements. 
- 
    <details><summary>Cliquez pour voir les images d'aide</summary>
 
    ![image14](https://github.com/Ditch04/Admin3T/assets/119525664/1fd86049-60b8-4fe7-8ef8-c38886ce2a19)
@@ -83,7 +81,6 @@
    </details>
 
    Vous devriez maintenant retrouver votre machine dans la console ADUC de votre Windows Server. Elle se trouve dans le Container `Computers`. Déplacez-la dans l'OU créée précédemment : `Ordinateurs`. Clic droit sur la machine, cliquez sur `Move` et sélectionnez l'OU `Ordinateurs` dans l'onglet qui s'ouvre. 
- 
    <details><summary>Cliquez pour voir les images d'aide</summary>
 
    ![image21](https://github.com/Ditch04/Admin3T/assets/119525664/c88053af-0829-4703-8011-c3329e772060)
@@ -100,13 +97,13 @@
 
 
 ## Gestion de domaine
-Nous allons maintenant définir quelques règles qui vont s'appliquer à tout le domaine en créant une Group Policy Object (GPO).
+
+Vous allez maintenant définir quelques règles qui vont s'appliquer à tout le domaine en créant une Group Policy Object (GPO).
 
 1. Vous allez tout d'abord créer une nouvelle Group Policy Object (GPO).
    * Sur votre Windows Server, accédez au menu `Group Policy Management` dans les Tools du Server Manager. 
    * Rendez-vous dans le "dossier" `Group Policy Object` se trouvant dans la racine de votre domaine 
    * Créez une nouvelle GPO : à l'aide d'un clic droit dans le champs libre, sélectionnez `New` et nommez votre nouvelle GPO
-
    <details><summary>Cliquez pour voir les images d'aide</summary>
 
    ![image26](https://github.com/Ditch04/Admin3T/assets/119525664/f9fb7a06-c098-4d98-9289-207c019b0fe5)
@@ -119,8 +116,8 @@ Nous allons maintenant définir quelques règles qui vont s'appliquer à tout le
    * Accédez ensuite au dossier `Time Providers` se trouvant au chemin suivant : Computer Configuration > Administrative Templates > System > Windows Time Service > Time Providers
    * Sélectionnez `Enable Windows NTP Client`
    * Rendez ces paramètres `Enable` et confirmez en cliquant sur `Apply`
-   
    <details><summary>Cliquez pour voir les images d'aide</summary>
+
    ![image29](https://github.com/Ditch04/Admin3T/assets/119525664/859e0d41-7d45-4b85-a01e-55b2a0d967d5)
    ![image30](https://github.com/Ditch04/Admin3T/assets/119525664/02f3773b-a4fc-4dfd-afb2-14f73a897cdd)  
    ![image31](https://github.com/Ditch04/Admin3T/assets/119525664/863ce3ee-c239-4311-ad46-4613f908e16b)
@@ -130,6 +127,35 @@ Nous allons maintenant définir quelques règles qui vont s'appliquer à tout le
    * Accédez au dossier `Password Policy` se trouvant suivant ce chemin : Policies > Security Policy > Password Policy
    * Cliquez sur `Password must meet complexity requirements`
    * Sélectionnez `Enabled`
+   <details><summary>Cliquez pour voir les images d'aide</summary>
+
+   ![image32](https://github.com/Ditch04/Admin3T/assets/119525664/325868b2-2831-4e2c-b3d1-54b606956f9d)
+   ![image32](https://github.com/Ditch04/Admin3T/assets/119525664/113f7be3-c8f5-4692-91f4-2b8ad346b9cc)
+   </details>
+
+
+4. L'étape suivante consiste à rendre le Domain Controller et le poste client joignable en RDP depuis votre poste utilisateur personnel à travers le VPN. 
+
+   * Dans l' OU `Ordinateurs`, créée précédemment dans l'AD, créez une nouvelle GPO à l'aide d'un clic droit dans le champs libre, nommez-la. 
+   * Une fois créée, double cliquez dessus afin d'ouvrir le Group Policy Management Editor 
+   * Accédez au dossier `Connections` : Computer configuration > Policy > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Client > Connections
+   * Cliquez sur : `Allow users to connect remotely by using Remote Desktop Service`
+   * Sélectionnez `Enabled`
+   <details><summary>Cliquez pour voir les images d'aide</summary>
+   
+   ![image34](https://github.com/Ditch04/Admin3T/assets/119525664/25f78910-48ee-46b8-a302-476a0c56573b)
+   ![image35](https://github.com/Ditch04/Admin3T/assets/119525664/0790f394-ec5c-459d-8605-eced2e5674c1)
+   ![image36](https://github.com/Ditch04/Admin3T/assets/119525664/36fa7c89-5bb4-4b8a-abce-91794c208a06)
+   ![image37](https://github.com/Ditch04/Admin3T/assets/119525664/1d10447e-d150-46b9-80d6-428b5f28d7d0)
+   </details>
+
+<details><summary>Si vous avez procédé correctement, vous devriez voir ceci sur votre machine client :</summary>
+
+</details>
+
+
+
+
 
 
 
