@@ -149,6 +149,19 @@ Vous allez maintenant définir quelques règles qui vont s'appliquer à tout le 
    ![image37](https://github.com/Ditch04/Admin3T/assets/119525664/1d10447e-d150-46b9-80d6-428b5f28d7d0)
    </details>
 
+   Sur votre machine client Windows : 
+   * Accédez à l'onglet `Remote Desktop` dans les paramètres 
+   * Cliquez sur `Select Users that can remotely access this PC`
+   * Ajoutez l'utilisateur que vous avez créé dans l'OU
+
+   <details><summary>Cliquez pour voir les images d'aide</summary>
+   
+   ![image38](https://github.com/Ditch04/Admin3T/assets/119525664/503a41dd-77df-43fc-8d30-b76ee61fab55)
+   ![image39](https://github.com/Ditch04/Admin3T/assets/119525664/0960b6a6-f405-4bcc-8c6b-b2c34a771890)
+   ![image40](https://github.com/Ditch04/Admin3T/assets/119525664/1426fd77-82c4-45d8-af41-56399e68e51e)
+   ![image41](https://github.com/Ditch04/Admin3T/assets/119525664/38e23eac-d370-4699-b422-b78e28cf1003)
+   </details> 
+
 <details><summary>Si vous avez procédé correctement, vous devriez voir ceci sur votre machine client :</summary>
 
 </details>
