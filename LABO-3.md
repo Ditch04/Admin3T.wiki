@@ -152,7 +152,7 @@ Vous allez maintenant définir quelques règles qui vont s'appliquer à tout le 
    Sur votre machine client Windows : 
    * Accédez à l'onglet `Remote Desktop` dans les paramètres 
    * Cliquez sur `Select Users that can remotely access this PC`
-   * Ajoutez l'utilisateur que vous avez créé dans l'OU
+   * Ajoutez votre utilisateur perso (que vous avez créé dans l'OU 'Utilisateurs')
 
    <details><summary>Cliquez pour voir les images d'aide</summary>
    
