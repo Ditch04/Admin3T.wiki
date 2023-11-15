@@ -12,7 +12,12 @@
       ![image](https://github.com/Ditch04/Admin3T/assets/93133032/d414d839-9b4d-44d5-9678-b54e7f40d808)
       ![image](https://github.com/Ditch04/Admin3T/assets/93133032/2626c832-bd75-4e72-87c7-0edcaa32f443)
 
-3. Ping entre VM dans l'hyperviseur :
+3. Changé le serveur DNS dans le pool du DHCP : 
+    - ICI. 
+     ![image](https://github.com/Ditch04/Admin3T/assets/93133032/9c6928af-0494-45f8-8e55-400a901e340b)
+
+
+4. Ping entre VM dans l'hyperviseur :
     - Vous devez ping le windows serveur d'un autre groupe dans le même Hyperviseur, ici nous pingons `172.31.214.1`.
     - Ne fonctionne pas pour l'instant.
 
