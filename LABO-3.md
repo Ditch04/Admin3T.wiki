@@ -2,6 +2,9 @@
 
 > Auteurs : Dylan Feron && Loïc Dero
 
+## Pour la résolution des problèmes sur l'ESXi : 
+[Cliquez ici pour avoir la démarche à suivre.](https://github.com/Ditch04/Admin3T/wiki/R%C3%A9solution-des-probl%C3%A8mes-ESXi)
+
 ## Création des Organizational Units
 
 1. Dans le server manager de votre Windows Server, ouvrez le menu `Tools` se trouvant en haut à droite de l'écran et sélectionnez `Active Directory Users and Computer`. Vous allez y gérer les objets de l'Active Directory, à savoir les utilisateurs, groupes et machines. 
