@@ -22,6 +22,9 @@
     - Ne fonctionne pas pour l'instant.
 
 4. VOILA VOUS AVEZ INTERNET SUR VOS VMs : 
-![image](https://github.com/Ditch04/Admin3T/assets/93133032/83cffe26-c838-4263-9ccc-c89e1672bcfb)
+     - sur le server Windows :
+       ![image](https://github.com/Ditch04/Admin3T/assets/93133032/83cffe26-c838-4263-9ccc-c89e1672bcfb)
+    - sur le client Zorin :
+       ![image](https://github.com/Ditch04/Admin3T/assets/93133032/273fa76c-b780-439c-b169-a79c8ed0e2b5)
 
 
