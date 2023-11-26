@@ -170,6 +170,15 @@ Vous allez maintenant définir quelques règles qui vont s'appliquer à tout le 
 </details>
 
 
+## Scripting 
+
+Ici vous treverez tout nos scripts...
+
+## Automatisation
+
+
+
+
 
 
 
