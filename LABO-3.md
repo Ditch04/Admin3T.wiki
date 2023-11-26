@@ -165,15 +165,11 @@ Vous allez maintenant définir quelques règles qui vont s'appliquer à tout le 
    ![image41](https://github.com/Ditch04/Admin3T/assets/119525664/38e23eac-d370-4699-b422-b78e28cf1003)
    </details> 
 
-<details><summary>Si vous avez procédé correctement, vous devriez voir ceci sur votre machine client :</summary>
-
-</details>
-
-
 ## Scripting 
-
-Ici vous treverez tout nos scripts...
-
+- [Le scirpt qui ajoute automatiquement (sur base d'un CSV) les Utilisateurs à l'Active Directory.](https://github.com/Ditch04/Admin3T/blob/main/addADUser.ps1)
+- [Le scirpt qui désactive automatiquement (sur base d'un CSV) des comptes utilisateurs de l'Active Directory.](https://github.com/Ditch04/Admin3T/blob/main/DisableADUser.ps1)
+- [Le scirpt qui débloque automatiquement les comptes utilisateurs ayant dépasser le nombre d'erreur autorisé.](https://github.com/Ditch04/Admin3T/blob/main/UnblockADUser.ps1)
+- [Le scirpt qui modifie automatiquemet (sur base d'un CSV) les informations d'un utilisateur.](https://github.com/Ditch04/Admin3T/blob/main/ModifyADUser.ps1)
 ## Automatisation
 
 
