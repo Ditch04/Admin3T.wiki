@@ -166,15 +166,31 @@ Vous allez maintenant définir quelques règles qui vont s'appliquer à tout le 
    </details> 
 
 ## Scripting 
-- [Le scirpt qui ajoute automatiquement (sur base d'un CSV) les Utilisateurs à l'Active Directory.](https://github.com/Ditch04/Admin3T/blob/main/addADUser.ps1)
-- [Le scirpt qui désactive automatiquement (sur base d'un CSV) des comptes utilisateurs de l'Active Directory.](https://github.com/Ditch04/Admin3T/blob/main/DisableADUser.ps1)
-- [Le scirpt qui débloque automatiquement les comptes utilisateurs ayant dépasser le nombre d'erreur autorisé.](https://github.com/Ditch04/Admin3T/blob/main/UnblockADUser.ps1)
-- [Le scirpt qui modifie automatiquemet (sur base d'un CSV) les informations d'un utilisateur.](https://github.com/Ditch04/Admin3T/blob/main/ModifyADUser.ps1)
+- [Le script qui ajoute automatiquement (sur base d'un CSV) les Utilisateurs à l'Active Directory.](https://github.com/Ditch04/Admin3T/blob/main/addADUser.ps1)
+- [Le script qui désactive automatiquement (sur base d'un CSV) des comptes utilisateurs de l'Active Directory.](https://github.com/Ditch04/Admin3T/blob/main/DisableADUser.ps1)
+- [Le script qui débloque automatiquement les comptes utilisateurs ayant dépasser le nombre d'erreur autorisé.](https://github.com/Ditch04/Admin3T/blob/main/UnblockADUser.ps1)
+- [Le script qui modifie automatiquement (sur base d'un CSV) les informations d'un utilisateur.](https://github.com/Ditch04/Admin3T/blob/main/ModifyADUser.ps1)
+
 ## Automatisation
 
+1. Dans le `Task Scheduler` de votre Windows Server, vous allez créer une nouvelle tâche en cliquant sur `Create Task`.
+2. Nommez cette nouvelle tâche, ici nous la nommons `Automatisation`. 
+3. Dans l'onglet `Triggers`, cliquez sur le bouton `New` et dans les `Advanced settings`, cochez la case `Repeat task every` et sélectionnez `1 hour`. 
+4. Dans l'onglet `Action`, cliquez sur `new` et sélectionnez l'action qui va être exécutée : ici `Start a program` et sélectionnez ensuite le script qui va être exécuté. 
+5. Terminez l'opération en cliquant sur `OK` et entrez le mot de passe admin lorsque demandé. 
 
 
+<details><summary>Cliquez pour voir les images d'aide</summary>
 
+![50](https://github.com/Ditch04/Admin3T/assets/119525664/8cbd42be-a674-4aae-a31b-62840c0a868a)
+![51](https://github.com/Ditch04/Admin3T/assets/119525664/cdbc40ce-cee0-4220-a519-bfcc2c2f40f4)
+![52](https://github.com/Ditch04/Admin3T/assets/119525664/90e925a4-5c04-407a-9420-e8c97a120092)
+![53](https://github.com/Ditch04/Admin3T/assets/119525664/696b1d3c-5c68-4bda-bb8a-85022ecb7b70)
+![54](https://github.com/Ditch04/Admin3T/assets/119525664/2089b0dd-0f4e-495e-a6c1-7f11683aa4c9)
+![55](https://github.com/Ditch04/Admin3T/assets/119525664/3001a9b0-5483-431d-9712-e0f05a3b2680)
+![56](https://github.com/Ditch04/Admin3T/assets/119525664/76b7748a-7bc9-4f62-af79-9d5f4b111cc7)
+
+</details>
 
 
 
