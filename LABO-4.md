@@ -1,5 +1,7 @@
 # Automatisation Active Directory 
 ## File sharing
-![image](https://github.com/Ditch04/Admin3T/assets/93133032/565f2ef1-a98b-48b8-817d-6b8fcf66b4bf)
+### Creation du groupe "HR" :
+Pour cela, rendez-vous dans les GPO de votre Active Directory : `Active Directory Users and Computers`. Allez dans `Groupes` puis créez en un nouveau et nommez le "HR".
+
 
 ## Exécution automatique du script
