@@ -25,6 +25,17 @@
    </details>
 
 ### Creation d'un Shared Folder
+- Dans le disque C, créer un dossier partagé nomé `File shared`
+
+
+   <details><summary>Cliquez pour voir les images d'aide</summary>
+
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/b377221f-aacb-412c-9cca-0c77afb9a444)
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/975fed5c-261e-4ed6-b828-a4b24e7a6738)
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/cb621dad-010e-4510-ab05-6ff878129adc)
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/cd785d5e-9f60-4608-a1dc-4a2992e74e68)
+
+   </details>
 
 ### Creation d'une GPO qui créer
 ## Exécution automatique du script
