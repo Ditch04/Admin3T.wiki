@@ -37,5 +37,16 @@
 
    </details>
 
+### Creation de deux fichiers CSV 
+- Rendez vous sur le fichier partagé `File sharing` et créez deux fichiers `csv` que vous appelerez `creation` et `supression`
+   <details><summary>Cliquez pour voir les images d'aide</summary>
+   
+  ![image](https://github.com/Ditch04/Admin3T/assets/93133032/ef369128-27a1-4151-b6be-534cfca2d864)
+  ![image](https://github.com/Ditch04/Admin3T/assets/93133032/3051b00c-8cdd-4715-a694-2ed2a81fb0c4)
+
+   </details>
+
 ### Creation d'une GPO qui créer
+
 ## Exécution automatique du script
+Voir 
