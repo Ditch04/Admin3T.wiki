@@ -64,6 +64,9 @@
 
    <details><summary>Cliquez pour voir les images d'aide</summary>
 
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/43c7c9bd-fd35-47eb-8fd7-21db48658d4f)
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/c889acd1-67bc-40dc-a80d-db8eee5122a2)
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/50b06c12-57a8-4d4e-a7ac-e0c67557541b)
    ![image](https://github.com/Ditch04/Admin3T/assets/93133032/358da8e5-d359-4a40-89ad-8fc2724d9340)
    ![image](https://github.com/Ditch04/Admin3T/assets/93133032/d6a54ec0-3d57-4bcf-aacb-821809948d9a)
    ![image](https://github.com/Ditch04/Admin3T/assets/93133032/7f654aae-de8f-43c3-9626-90acbb47da8b)
