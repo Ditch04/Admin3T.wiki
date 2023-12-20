@@ -1,9 +1,10 @@
 # Automatisation Active Directory 
 ## File sharing
 ### Creation du groupe "HR" :
-- Pour cela, rendez-vous dans les GPO de votre Active Directory : `Active Directory Users and Computers`. Allez dans `Groupes` puis créez en un nouveau et nommez le.
+- Pour cela, rendez-vous dans les GPO de votre Active Directory : `Active Directory Users and Computers`. Allez dans `Groupes` puis créez en un nouveau, nommé le `HR`. Sélectionnez `Global` dans le `Groupe scope` et selectionnez `Security` dans le `Groupe type`
    <details><summary>Cliquez pour voir les images d'aide</summary>
    <img width="1024" alt="1" src="https://github.com/Ditch04/Admin3T/assets/93133032/b9521460-452a-414d-afb1-25127c1f306c">
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/02d3b842-c6dc-433c-9e05-c076ea3c381a)
 
    </details>
 - Créer ensuite un utilisateur test et placons dans le groupes créé, cela nous servira de tester les nouvelles regles de ce groupe. 
