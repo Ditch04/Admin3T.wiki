@@ -8,8 +8,10 @@
    ![image](https://github.com/Ditch04/Admin3T/assets/93133032/02d3b842-c6dc-433c-9e05-c076ea3c381a)
 
    </details>
-- Créer ensuite un utilisateur test et placons dans le groupes créé, cela nous servira de tester les nouvelles regles de ce groupe. 
+- Créer ensuite un utilisateur test dans le groupes créé, cela nous servira de tester les nouvelles regles de ce groupe. 
    <details><summary>Cliquez pour voir les images d'aide</summary>
+   <img width="1025" alt="2" src="https://github.com/Ditch04/Admin3T/assets/93133032/af011060-0a84-45d8-884d-6a2cc5b18197">
+
 
    </details>
 ### Creation d'un Shared Folder
