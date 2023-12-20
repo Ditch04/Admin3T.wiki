@@ -8,6 +8,7 @@
    ![image](https://github.com/Ditch04/Admin3T/assets/93133032/02d3b842-c6dc-433c-9e05-c076ea3c381a)
 
    </details>
+
 - Créer ensuite un utilisateur test dans le groupe créé, cela nous servira à tester les nouvelles regles de ce groupe. 
    <details><summary>Cliquez pour voir les images d'aide</summary>
    <img width="1025" alt="2" src="https://github.com/Ditch04/Admin3T/assets/93133032/af011060-0a84-45d8-884d-6a2cc5b18197">
@@ -15,6 +16,14 @@
 
 
    </details>
+
+- Afin de vérifier si l'utilisateur est bien dans le groupe `HR`, on double clic sur l'utilisateur et voir dans `Member of`, `HR` devrait apparaitre.
+   <details><summary>Cliquez pour voir les images d'aide</summary>
+
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/dd6ba011-eb72-4146-8341-4ea754d7d8da)
+
+   </details>
+
 ### Creation d'un Shared Folder
 
 ### Creation d'une GPO qui créer
