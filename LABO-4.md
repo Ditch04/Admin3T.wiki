@@ -25,7 +25,7 @@
    </details>
 
 ### Creation d'un Shared Folder
-- Dans le disque C, créer un dossier partagé nomé `File shared`
+- Dans le disque C, créez un dossier partagé nomé `File shared`, faites un clic droit dessus et rendez-vous dans `Give access to`, selectionnez `Specific people...`, choissisez le groupe `HR` et selectionnez `Read/Write` dans les `Permissions Level`. votre dossier est partagé.
 
 
    <details><summary>Cliquez pour voir les images d'aide</summary>
