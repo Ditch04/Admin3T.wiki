@@ -77,4 +77,4 @@
 
    </details>
 ## Exécution automatique du script
-Voir 
+Voir [TP03-Automatisation](https://github.com/Ditch04/Admin3T/wiki/LABO-3#automatisation)
