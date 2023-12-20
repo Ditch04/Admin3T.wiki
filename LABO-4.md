@@ -68,6 +68,8 @@
    ![image](https://github.com/Ditch04/Admin3T/assets/93133032/d6a54ec0-3d57-4bcf-aacb-821809948d9a)
    ![image](https://github.com/Ditch04/Admin3T/assets/93133032/7f654aae-de8f-43c3-9626-90acbb47da8b)
    ![image](https://github.com/Ditch04/Admin3T/assets/93133032/d7604783-0ed9-4eb8-b557-1034d98b0b3c)
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/2921adb9-d5e1-4bfa-89b2-d09f403758f4)
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/1fb5eef2-d1b0-4e10-8cd0-40ab9c02a92c)
 
 
    </details>
