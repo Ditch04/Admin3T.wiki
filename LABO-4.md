@@ -36,7 +36,13 @@
    ![image](https://github.com/Ditch04/Admin3T/assets/93133032/cd785d5e-9f60-4608-a1dc-4a2992e74e68)
 
    </details>
+- Connectez vous avec un utilisateur du groupe `HR`, consultez l'explorateur de fichier et rendez-vous dans `Network`. Un message apparaitra cliquez sur `Click to change` en haut de la page. Ensuite, un fois le serveur chargé, connectez vous avec vos identifant administrateur. Vous verrez ensuite le contenu du fichier.
+   <details><summary>Cliquez pour voir les images d'aide</summary>
 
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/79f986bd-2f8a-4c85-b91d-62bbde945f6e)
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/b8378da9-5a41-4630-83a5-07ea3b11ab4c)
+
+   </details>
 ### Creation de deux fichiers CSV 
 - Rendez vous sur le fichier partagé `File sharing` et créez deux fichiers `csv` que vous appelerez `creation` et `supression`
    <details><summary>Cliquez pour voir les images d'aide</summary>
@@ -46,7 +52,14 @@
 
    </details>
 
-### Creation d'une GPO qui créer
+### Creation d'une GPO
+- Rendez-vous dans votre serveur windows sur l'onglet `Group Policy Objects` dans votre Active Directory. Créez en une nouvelle que vous nommerez `creation disque réseau`.
+   <details><summary>Cliquez pour voir les images d'aide</summary>
 
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/35b76778-9b80-4ab1-83b5-5e5247faf980)
+   ![image](https://github.com/Ditch04/Admin3T/assets/93133032/461073ee-ac88-4651-abce-600deea6f9c4)
+
+   </details>
+- Faites un clic droit sur la nouvelle GPO, allez dans `Edit`puis dans `Drive Maps`, selectionnez `New` et `Mapped Drive`
 ## Exécution automatique du script
 Voir 
