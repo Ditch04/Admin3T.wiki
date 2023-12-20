@@ -36,6 +36,12 @@
    ![image](https://github.com/Ditch04/Admin3T/assets/93133032/cd785d5e-9f60-4608-a1dc-4a2992e74e68)
 
    </details>
+- Enfin, connectez-vous sur la machine de l'utilisateur créé à l'étape précédente et rendez vous dans l'explorateur de fichier.
 
+   <details><summary>Cliquez pour voir les images d'aide</summary>
+
+   
+
+   </details>
 ### Creation d'une GPO qui créer
 ## Exécution automatique du script
