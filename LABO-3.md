@@ -116,7 +116,7 @@ Vous allez maintenant définir quelques règles qui vont s'appliquer à tout le 
 
 2. Vous allez maintenant configurer cette GPO afin de rendre les paramètres NTP accessibles à toutes nouvelles machines.
    * Clic droit sur la nouvelle GPO > `Edit`
-   * Accédez ensuite au dossier `Time Providers` se trouvant au chemin suivant : Computer Configuration > Administrative Templates > System > Windows Time Service > Time Providers
+   * Accédez ensuite au dossier `Time Providers` se trouvant au chemin suivant : Computer Configuration > Policies > Administrative Templates > System > Windows Time Service > Time Providers
    * Sélectionnez `Enable Windows NTP Client`
    * Rendez ces paramètres `Enable` et confirmez en cliquant sur `Apply`
    <details><summary>Cliquez pour voir les images d'aide</summary>
@@ -127,7 +127,7 @@ Vous allez maintenant définir quelques règles qui vont s'appliquer à tout le 
    </details>
 
 3. Toujours dans la configuration de cette GPO, vous allez définir une politique de complexité des mots de passe. 
-   * Accédez au dossier `Password Policy` se trouvant suivant ce chemin : Policies > Security Policy > Password Policy
+   * Accédez au dossier `Password Policy` se trouvant suivant ce chemin : Policies > Windows Settings > Security Policy > Password Policy
    * Cliquez sur `Password must meet complexity requirements`
    * Sélectionnez `Enabled`
    <details><summary>Cliquez pour voir les images d'aide</summary>
