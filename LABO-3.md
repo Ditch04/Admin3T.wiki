@@ -127,7 +127,7 @@ Vous allez maintenant définir quelques règles qui vont s'appliquer à tout le 
    </details>
 
 3. Toujours dans la configuration de cette GPO, vous allez définir une politique de complexité des mots de passe. 
-   * Accédez au dossier `Password Policy` se trouvant suivant ce chemin : Policies > Windows Settings > Security Policy > Password Policy
+   * Accédez au dossier `Password Policy` se trouvant suivant ce chemin : Policies > Windows Settings > Security Settings > Password Policy
    * Cliquez sur `Password must meet complexity requirements`
    * Sélectionnez `Enabled`
    <details><summary>Cliquez pour voir les images d'aide</summary>
